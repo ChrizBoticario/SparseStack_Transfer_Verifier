@@ -6,7 +6,7 @@ Check a local OME-Zarr transfer against a receipt from the sender. Sparse chunks
 
 Use Windows 11 x64 and [Python 3.11](https://www.python.org/downloads/). The Python launcher must respond to `py -3.11 --version`.
 
-1. Extract `SparseStack_Transfer_Verifier-0.1.0.zip`.
+1. Download and extract the repository ZIP from GitHub.
 2. Open PowerShell in the writable, extracted `SparseStack_Transfer_Verifier` directory.
 3. Install the pinned rclone release. This step needs internet access.
 
@@ -14,7 +14,7 @@ Use Windows 11 x64 and [Python 3.11](https://www.python.org/downloads/). The Pyt
    powershell -NoProfile -ExecutionPolicy Bypass -File .\Codes\Install-Rclone.ps1
    ```
 
-4. Run the demo.
+4. Run the program with its built-in sample.
 
    ```powershell
    py -3.11 .\Codes\sparsestack.py demo
@@ -22,9 +22,9 @@ Use Windows 11 x64 and [Python 3.11](https://www.python.org/downloads/). The Pyt
 
 ## First task
 
-An imaging-core receiver needs to check a copy before it becomes the permanent copy. The demo creates a synthetic two-level pyramid. It leaves a fill chunk unwritten. It records the source file inventory and creates a receiver copy. It checks the intact copy, removes one materialized receiver chunk, and checks again.
+An imaging-core receiver needs to check a copy before it becomes the permanent copy. The built-in sample creates a synthetic two-level pyramid. It leaves a fill chunk unwritten. It records the source file inventory and creates a receiver copy. It checks the intact copy, removes one materialized receiver chunk, and checks again.
 
-The intact copy must match. The second check must report one missing chunk at level 1, grid `[0, 1]`. Its pixel bounds are `y [0, 2)` and `x [2, 4)` at that level. The unwritten chunk at grid `[1, 0]` must produce zero findings. The demo exits with code 0 after both expected outcomes occur. The generated datasets are removed when the demo ends. Run the same command to repeat it.
+The intact copy must match. The second check must report one missing chunk at level 1, grid `[0, 1]`. Its pixel bounds are `y [0, 2)` and `x [2, 4)` at that level. The unwritten chunk at grid `[1, 0]` must produce zero findings. The sample command exits with code 0 after both expected outcomes occur. The generated datasets are removed when the command ends. Run the same command to repeat it.
 
 ## Check your own transfer
 
