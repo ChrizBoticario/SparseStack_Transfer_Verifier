@@ -1,0 +1,6 @@
+/.tools/
+/.work/
+/Assets/Packages/
+/Assets/Portfolio/
+__pycache__/
+*.py[cod]

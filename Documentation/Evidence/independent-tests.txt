@@ -1,0 +1,63 @@
+SparseStack independent CLI verification
+Candidate MAJ-20261211-03-W01 | contract STV-A1 | reuse-first private extension
+Role: factory_test_engineer. Separate test authorship, shared workspace.
+Run start UTC: 2026-12-26T09:53:36.970885+00:00
+Python: 3.11.5
+rclone version exit: 0
+rclone v1.76.1
+- os/version: Microsoft Windows 11 Home Single Language 26H2 26H2 (64 bit)
+- os/kernel: 10.0.26300.10251 (x86_64)
+- os/type: windows
+- os/arch: amd64
+- go/version: go1.27.5
+- go/linking: static
+- go/tags: cmount
+
+Revision SHA-256 before and after test:
+61b4d23f651dcc83593cf1906f5f16beef1e4785544a80053c02fd1b33c90fdc  Codes/sparsestack.py
+0e4df893088fabbae6e7300334282e18b7e65ac8a81a4099de23b256c079ed05  Codes/sparsestack_profile.py
+9c73988a43744b21b19a58d5c3083c46b307da02715854763d22133939fd5cc1  Codes/tests/test_transfer_acceptance.py
+a85e45ea173c71fba29698c784a2af6173a3baafc522e67b409c3de6c4ad80c7  .tools/rclone-v1.76.1-windows-amd64/rclone.exe
+Revision stable during test: True
+
+Working directory: project root
+Command: py -3.11 -B -m unittest discover -s Codes/tests -v
+Exit: 0
+test_s1_s2_s3_s4_synthetic_matrix (test_transfer_acceptance.TransferAcceptance.test_s1_s2_s3_s4_synthetic_matrix)
+24 runs using 8 frozen receipts, split by correct/missing/changed. ... ok
+test_s3_empty_receiver_reports_every_materialized_key (test_transfer_acceptance.TransferAcceptance.test_s3_empty_receiver_reports_every_materialized_key) ... ok
+test_s3_source_index_when_receiver_metadata_absent (test_transfer_acceptance.TransferAcceptance.test_s3_source_index_when_receiver_metadata_absent) ... ok
+test_s5_read_failure_is_distinct_from_difference (test_transfer_acceptance.TransferAcceptance.test_s5_read_failure_is_distinct_from_difference) ... ok
+test_s5_reject_directory_junction (test_transfer_acceptance.TransferAcceptance.test_s5_reject_directory_junction) ... ok
+test_s5_reject_malformed_receipt_and_unsafe_manifest_keys (test_transfer_acceptance.TransferAcceptance.test_s5_reject_malformed_receipt_and_unsafe_manifest_keys) ... ok
+test_s5_reject_unsupported_source_and_unsafe_destination_for_receipt (test_transfer_acceptance.TransferAcceptance.test_s5_reject_unsupported_source_and_unsafe_destination_for_receipt) ... ok
+test_s5_tool_failure_and_environment_isolation (test_transfer_acceptance.TransferAcceptance.test_s5_tool_failure_and_environment_isolation) ... ok
+test_s6_cli_help_and_documented_demo_cleanup (test_transfer_acceptance.TransferAcceptance.test_s6_cli_help_and_documented_demo_cleanup) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 24.147s
+
+OK
+
+Verified when test run passes:
+S1: 8 intact sparse copies, exits 0, 0 findings. Source folder removed before verify.
+S2: 8 isolated lost materialized chunks. Exit 1 and correct source level, grid, bounds.
+S3: 4 changed chunks and 4 changed metadata files. Empty receiver, missing root/array metadata, and extra-file checks.
+S4: rank 2-5, slash and dot keys, nonnumeric array names, edge bounds clipped to source shape.
+S5: invalid receipt/traversal, unsupported format/grid/sharding, existing or in-tree receipt, junction, missing rclone, inherited rclone settings, Windows file sharing error and recovery.
+S6 local: help/demo from different cwd, spaces in executable and store paths, no leftover samples.
+Data used: independent synthetic byte-codec Zarr v3 fixtures. Real rclone and filesystem.
+Boundary: this transcript does not cover package extraction, external operator adoption, or full NGFF conformance.
+
+Command: py -3.11 -B <absolute app path> demo
+Working directory: separate empty path with spaces beneath project scratch.
+Exit: 0
+SEALED | 7 files | source moved out of its original path
+MATCH | 7 files checked | 0 findings
+DIFFERENT | 7 files checked | 1 finding
+MISSING chunk overview/c/0/1 | level 1 | grid (0, 1) | y[0:2], x[2:4]
+DEMO PASS | temporary files removed
+Alternate working directory remained empty: True
+Demo temporary paths cleaned: True
+Test sample directory empty: True
+Result: PASS

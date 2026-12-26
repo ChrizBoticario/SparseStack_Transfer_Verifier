@@ -1,0 +1,511 @@
+{
+  "zarr": "3.5.0",
+  "numpy": "2.5.5",
+  "strict_supported": true,
+  "entries": [
+    {
+      "seed": 0,
+      "scenario": "correct",
+      "rclone_exit": 0,
+      "rclone_differences": [],
+      "annotation": [],
+      "strict_rejects": true
+    },
+    {
+      "seed": 0,
+      "scenario": "missing",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "+ coarse/c/0/1"
+      ],
+      "annotation": [
+        {
+          "result": "missing",
+          "path": "coarse/c/0/1",
+          "kind": "chunk",
+          "level": 1,
+          "grid": [
+            0,
+            1
+          ],
+          "pixel_region": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 0,
+      "scenario": "changed",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "* coarse/c/0/1"
+      ],
+      "annotation": [
+        {
+          "result": "changed",
+          "path": "coarse/c/0/1",
+          "kind": "chunk",
+          "level": 1,
+          "grid": [
+            0,
+            1
+          ],
+          "pixel_region": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 1,
+      "scenario": "correct",
+      "rclone_exit": 0,
+      "rclone_differences": [],
+      "annotation": [],
+      "strict_rejects": true
+    },
+    {
+      "seed": 1,
+      "scenario": "missing",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "+ coarse/c/0/1"
+      ],
+      "annotation": [
+        {
+          "result": "missing",
+          "path": "coarse/c/0/1",
+          "kind": "chunk",
+          "level": 1,
+          "grid": [
+            0,
+            1
+          ],
+          "pixel_region": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 1,
+      "scenario": "changed",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "* coarse/c/0/1"
+      ],
+      "annotation": [
+        {
+          "result": "changed",
+          "path": "coarse/c/0/1",
+          "kind": "chunk",
+          "level": 1,
+          "grid": [
+            0,
+            1
+          ],
+          "pixel_region": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 2,
+      "scenario": "correct",
+      "rclone_exit": 0,
+      "rclone_differences": [],
+      "annotation": [],
+      "strict_rejects": true
+    },
+    {
+      "seed": 2,
+      "scenario": "missing",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "+ coarse/c/0/1"
+      ],
+      "annotation": [
+        {
+          "result": "missing",
+          "path": "coarse/c/0/1",
+          "kind": "chunk",
+          "level": 1,
+          "grid": [
+            0,
+            1
+          ],
+          "pixel_region": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 2,
+      "scenario": "changed",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "* coarse/c/0/1"
+      ],
+      "annotation": [
+        {
+          "result": "changed",
+          "path": "coarse/c/0/1",
+          "kind": "chunk",
+          "level": 1,
+          "grid": [
+            0,
+            1
+          ],
+          "pixel_region": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 3,
+      "scenario": "correct",
+      "rclone_exit": 0,
+      "rclone_differences": [],
+      "annotation": [],
+      "strict_rejects": true
+    },
+    {
+      "seed": 3,
+      "scenario": "missing",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "+ coarse/c/0/1"
+      ],
+      "annotation": [
+        {
+          "result": "missing",
+          "path": "coarse/c/0/1",
+          "kind": "chunk",
+          "level": 1,
+          "grid": [
+            0,
+            1
+          ],
+          "pixel_region": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 3,
+      "scenario": "changed",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "* coarse/c/0/1"
+      ],
+      "annotation": [
+        {
+          "result": "changed",
+          "path": "coarse/c/0/1",
+          "kind": "chunk",
+          "level": 1,
+          "grid": [
+            0,
+            1
+          ],
+          "pixel_region": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 4,
+      "scenario": "correct",
+      "rclone_exit": 0,
+      "rclone_differences": [],
+      "annotation": [],
+      "strict_rejects": true
+    },
+    {
+      "seed": 4,
+      "scenario": "missing",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "+ coarse/c/0/1"
+      ],
+      "annotation": [
+        {
+          "result": "missing",
+          "path": "coarse/c/0/1",
+          "kind": "chunk",
+          "level": 1,
+          "grid": [
+            0,
+            1
+          ],
+          "pixel_region": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 4,
+      "scenario": "changed",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "* coarse/zarr.json"
+      ],
+      "annotation": [
+        {
+          "result": "changed",
+          "path": "coarse/zarr.json",
+          "kind": "metadata",
+          "level": 1
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 5,
+      "scenario": "correct",
+      "rclone_exit": 0,
+      "rclone_differences": [],
+      "annotation": [],
+      "strict_rejects": true
+    },
+    {
+      "seed": 5,
+      "scenario": "missing",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "+ coarse/c/0/1"
+      ],
+      "annotation": [
+        {
+          "result": "missing",
+          "path": "coarse/c/0/1",
+          "kind": "chunk",
+          "level": 1,
+          "grid": [
+            0,
+            1
+          ],
+          "pixel_region": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 5,
+      "scenario": "changed",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "* coarse/zarr.json"
+      ],
+      "annotation": [
+        {
+          "result": "changed",
+          "path": "coarse/zarr.json",
+          "kind": "metadata",
+          "level": 1
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 6,
+      "scenario": "correct",
+      "rclone_exit": 0,
+      "rclone_differences": [],
+      "annotation": [],
+      "strict_rejects": true
+    },
+    {
+      "seed": 6,
+      "scenario": "missing",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "+ coarse/c/0/1"
+      ],
+      "annotation": [
+        {
+          "result": "missing",
+          "path": "coarse/c/0/1",
+          "kind": "chunk",
+          "level": 1,
+          "grid": [
+            0,
+            1
+          ],
+          "pixel_region": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 6,
+      "scenario": "changed",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "* coarse/zarr.json"
+      ],
+      "annotation": [
+        {
+          "result": "changed",
+          "path": "coarse/zarr.json",
+          "kind": "metadata",
+          "level": 1
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 7,
+      "scenario": "correct",
+      "rclone_exit": 0,
+      "rclone_differences": [],
+      "annotation": [],
+      "strict_rejects": true
+    },
+    {
+      "seed": 7,
+      "scenario": "missing",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "+ coarse/c/0/1"
+      ],
+      "annotation": [
+        {
+          "result": "missing",
+          "path": "coarse/c/0/1",
+          "kind": "chunk",
+          "level": 1,
+          "grid": [
+            0,
+            1
+          ],
+          "pixel_region": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "strict_rejects": true
+    },
+    {
+      "seed": 7,
+      "scenario": "changed",
+      "rclone_exit": 1,
+      "rclone_differences": [
+        "* coarse/zarr.json"
+      ],
+      "annotation": [
+        {
+          "result": "changed",
+          "path": "coarse/zarr.json",
+          "kind": "metadata",
+          "level": 1
+        }
+      ],
+      "strict_rejects": true
+    }
+  ]
+}
