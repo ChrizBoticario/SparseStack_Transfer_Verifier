@@ -2,8 +2,6 @@
 
 Check a local OME-Zarr transfer against a receipt from the sender. Sparse chunks that were absent when the sender made the receipt can stay absent. The verifier uses rclone for byte comparison and adds the resolution level, grid coordinate, and pixel bounds to chunk findings.
 
-![Generated portfolio illustration of two sparse image pyramids with one missing tile](Assets/Portfolio/sparsestack-cover.png)
-
 ## Set up and run
 
 Use Windows 11 x64 and [Python 3.11](https://www.python.org/downloads/). The Python launcher must respond to `py -3.11 --version`.
